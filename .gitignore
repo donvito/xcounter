@@ -1,0 +1,16 @@
+# Node
+node_modules
+
+# Env
+.env
+
+# Data artifacts
+screenshots/
+logs/
+tmp/
+output/
+*.traineddata
+
+# OS
+.DS_Store
+
